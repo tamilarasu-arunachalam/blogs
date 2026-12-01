@@ -39,7 +39,7 @@ Even though it is a web resource, it looks like a model-driven app. If it were b
 
 Below is the full source code for user app access checker web resource.
 
-\<script src='https://gist.github.com/tamilarasu-arunachalam/c799c818b5b43670dfd9d35351d6e1fc.js'>\</script>
+\<script src="https://gist.github.com/tamilarasu-arunachalam/c799c818b5b43670dfd9d35351d6e1fc.js">\</script>
 
 #### References:
 
