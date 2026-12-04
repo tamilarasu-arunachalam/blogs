@@ -30,9 +30,9 @@ If you are looking for an option to use dark mode just for yourself or don’t w
 
 In this approach, we simply create a JavaScript bookmark in the browser that appends and removes the URL parameter. Find the JavaScript code below.
 
+![Dynamics 365 CRM dark mode enabled in a model-driven app](/assets/images/create-bookmarklet.png)
+
 To create it, open the browser’s Bookmark Manager (`Ctrl + Shift + O`), click the ellipsis (**...**) → **Add new bookmark**. Enter a name, paste the code below in the URL field, and click **Save**. For convenience, add it to the bookmarks bar.
-
-
 
 If you want to know more URL parameter shortcuts and try them as bookmarklets, check out my recent blog about them [here](https://tamilarasu.blog/debugging-and-troubleshooting-shortcuts-model-driven-apps.html).
 
@@ -40,13 +40,23 @@ If you want to know more URL parameter shortcuts and try them as bookmarklets, c
 
 This approach is not documented, and I recommend using the Bookmarklet Way if you want to use this feature. However, we can learn something new from this approach. I have a developer instance, and I wanted to try the dark/light mode feature inside the app like the one available in the Admin Center.
 
+![Ribbon Workbench implementation for Dynamics 365 dark mode toggle](/assets/images/add-command-buttons-dark-light-mode.png)
+
 I created two buttons in the **Application Ribbon** using **Ribbon Workbench** to implement **theme switching in a Model-Driven App**. However, we need to show the button based on the current mode. If the app is in light mode, the dark mode button should be shown, and vice versa.
 
+![Custom dark and light mode buttons in Dynamics 365 Ribbon Workbench](/assets/images/Enable-Rule-Light-Mode.png)
+
+![Ribbon Workbench implementation for Dynamics 365 dark mode toggle](/assets/images/Enable-Rule-Dark-Mode.png)
+
 To hide the buttons, we have to create two enable rules, DarkMode and LightMode, these Ribbon Workbench Enable Rules help dynamically switch between Light Mode and Dark Mode in Dynamics 365 CRM. Refer to the attached images above and set the enable rules for the command.
+
+![Ribbon Workbench implementation for Dynamics 365 dark mode toggle](/assets/images/command-Dark-Mode.png)
 
 Finally, both commands should be configured as shown in the image above. Publish the changes. I created a new **JavaScript Web Resource** to handle **Model-Driven App theme switching** and manage the required URL parameters. As I couldn’t find icons for Dark Mode and Light Mode, I created custom SVG web resources and uploaded them. After publishing the solution and a couple of debugging sessions, it worked. Below is the code I’ve used.
 
 **Note:** As this is not a documented feature, it is not recommended to use it in production environments.
+
+![Model-Driven App theme switching using custom ribbon commands](/assets/images/dynamics-365-crm-custom-light-dark-mode.gif)
 
 #### References:
 
