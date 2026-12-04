@@ -29,10 +29,10 @@ It is not as simple as just appending the parameter. There are a lot of checks t
 If you are looking for an option to use dark mode just for yourself or don’t want to add customizations to the app, you can follow this approach. This approach provides a simple way to use Dynamics 365 Dark Mode without making any Dynamics 365 CRM customizations. As dark/light mode switching is not documented, I recommend following this approach since it does not involve any customization to the app.
 
 In this approach, we simply create a JavaScript bookmark in the browser that appends and removes the URL parameter. Find the JavaScript code below.
+<script src="https://gist.github.com/tamilarasu-arunachalam/7a3e691dbd336086e34c3810c7defa58.js?file=darkModeBookmarklet.js">\</script>
+To create it, open the browser’s Bookmark Manager (`Ctrl + Shift + O`), click the ellipsis (**...**) → **Add new bookmark**. Enter a name, paste the code below in the URL field, and click **Save**. For convenience, add it to the bookmarks bar.
 
 ![Dynamics 365 CRM dark mode enabled in a model-driven app](/assets/images/create-bookmarklet.png)
-
-To create it, open the browser’s Bookmark Manager (`Ctrl + Shift + O`), click the ellipsis (**...**) → **Add new bookmark**. Enter a name, paste the code below in the URL field, and click **Save**. For convenience, add it to the bookmarks bar.
 
 If you want to know more URL parameter shortcuts and try them as bookmarklets, check out my recent blog about them [here](https://tamilarasu.blog/debugging-and-troubleshooting-shortcuts-model-driven-apps.html).
 
@@ -53,6 +53,7 @@ To hide the buttons, we have to create two enable rules, DarkMode and LightMode,
 ![Ribbon Workbench implementation for Dynamics 365 dark mode toggle](/assets/images/command-Dark-Mode.png)
 
 Finally, both commands should be configured as shown in the image above. Publish the changes. I created a new **JavaScript Web Resource** to handle **Model-Driven App theme switching** and manage the required URL parameters. As I couldn’t find icons for Dark Mode and Light Mode, I created custom SVG web resources and uploaded them. After publishing the solution and a couple of debugging sessions, it worked. Below is the code I’ve used.
+<script src="https://gist.github.com/tamilarasu-arunachalam/7a3e691dbd336086e34c3810c7defa58.js?file=tx_toggleCurrentThemeMode.js">\</script>
 
 **Note:** As this is not a documented feature, it is not recommended to use it in production environments.
 
