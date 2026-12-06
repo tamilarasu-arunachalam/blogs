@@ -12,9 +12,6 @@
   <link rel="manifest" href="{{ '/assets/favicon/site.webmanifest' | relative_url }}">
   {% seo title=false %}
   <title>{{ page.seo_title | default: page.title }}</title>
-  {% if paginator and paginator.page > 1 %}
-  <meta name="robots" content="noindex, follow">
-  {% endif %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}"
     href="{{ site.url }}{{ site.baseurl }}/feed.xml">
   <!-- keywords -->
@@ -186,6 +183,16 @@
         });
       }
     });
+  </script>
+  <script>
+    window.addEventListener('load', function () {
+      const coffeeModal = document.getElementById('coffee-thanks-modal');
+      if (!coffeeModal || !window.bootstrap) return;
+
+      window.setTimeout(function () {
+        window.bootstrap.Modal.getOrCreateInstance(coffeeModal).show();
+      }, 30000);
+    }, { once: true });
   </script>
 </body>
 

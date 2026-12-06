@@ -46,6 +46,7 @@ read_time: "8 min read"
 - **📌 Pinned Posts**: Set `pinned: true` in any post to make it stay at the top of the homepage list permanently.
 - **🔗 Clean URLs**: Your URLs are now automatically formatted as `yourdomain.com/post-title.html` for better SEO and clean sharing.
 - **🧭 Live Category Filter**: The home page builds its filter buttons from the distinct `category` values used in published posts. Add a `category` to a new post and its filter option appears on the next site build; `categories` is for secondary tags and does not add filter options.
+- **📚 Load More**: The homepage and category-filtered post lists reveal five more posts each time you select **Load more**.
 - **🗂️ Table of Contents**: Use the `topics:` field in the front matter to generate a professional TOC at the top of your post.
 - **💡 Smart Related Posts**: The bottom of every post now features a 3-grid "You might also like" section, which intelligently pulls articles from the same category.
 - **❓ FAQ Accordion**: Use the `faq:` field in the front matter to include a professional FAQ section at the end of your content.
@@ -83,7 +84,7 @@ read_time: "8 min read"
 
 ## 🧑‍💻 Content Management System
 
-Sveltia CMS is available at `/admin/` and manages posts in `_posts/`. Common pages are available as editable files: `about.md`, `contact.md`, `privacy.md`, and `terms.md`.
+Sveltia CMS is available at `/admin/` and manages posts in `_posts/`. Common pages are available as editable files: `about.md`, `contact.md`, `privacy.md`, and `terms.md`. The **Tool Pages** collection also lets you edit the tools listing and each standalone tool page, including its metadata, FAQs, and page content.
 
 The Blog Posts collection stores uploaded images under `assets/images/<post-slug>/`. The post slug is based on its date and title; `post_id` remains a separate field.
 

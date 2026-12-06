@@ -65,8 +65,8 @@ image:
         <div class="row">
             <div class="col-lg-10 mx-auto" id="post-list-container">
                 
-                {% for post in paginator.posts %}
-                <article class="post-list-item" style="display: grid; transition: opacity 0.3s ease;">
+                {% for post in site.posts %}
+                <article class="post-list-item" style="display: grid; transition: opacity 0.3s ease;"{% if forloop.index > 5 %} hidden{% endif %}>
                     <div class="post-thumbnail-wrapper">
                         <a href="{{ post.url | relative_url }}">
                             {% include image.html url=post.image alt=post.title class="post-thumbnail" %}
@@ -95,73 +95,17 @@ image:
                 </article>
                 {% endfor %}
 
-                <!-- Pagination Controls -->
-                {% if paginator.total_pages > 1 %}
-                <nav aria-label="Page navigation" class="mt-5">
-                    <ul class="pagination justify-content-center">
-                        {% if paginator.page > 1 %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ '/' | relative_url }}" aria-label="First">
-                                <i class="bi bi-chevron-double-left"></i>
-                            </a>
-                        </li>
-                        {% endif %}
-
-                        {% if paginator.previous_page %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ paginator.previous_page_path | relative_url }}" aria-label="Previous">
-                                <i class="bi bi-chevron-left"></i>
-                            </a>
-                        </li>
-                        {% endif %}
-
-                        {% assign start_page = paginator.page | minus: 1 %}
-                        {% if start_page < 1 %}
-                            {% assign start_page = 1 %}
-                        {% endif %}
-                        {% assign end_page = start_page | plus: 3 %}
-                        {% if end_page > paginator.total_pages %}
-                            {% assign end_page = paginator.total_pages %}
-                            {% assign start_page = end_page | minus: 3 %}
-                            {% if start_page < 1 %}
-                                {% assign start_page = 1 %}
-                            {% endif %}
-                        {% endif %}
-
-                        {% for page in (start_page..end_page) %}
-                        {% if page == paginator.page %}
-                        <li class="page-item active" aria-current="page">
-                            <span class="page-link rounded-circle border-0 bg-dark text-white mx-1">{{ page }}</span>
-                        </li>
-                        {% elsif page == 1 %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ '/' | relative_url }}">{{ page }}</a>
-                        </li>
-                        {% else %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ site.paginate_path | relative_url | replace: ':num', page }}">{{ page }}</a>
-                        </li>
-                        {% endif %}
-                        {% endfor %}
-
-                        {% if paginator.next_page %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ paginator.next_page_path | relative_url }}" aria-label="Next">
-                                <i class="bi bi-chevron-right"></i>
-                            </a>
-                        </li>
-                        {% endif %}
-
-                        {% if paginator.page < paginator.total_pages %}
-                        <li class="page-item">
-                            <a class="page-link rounded-circle border-0 bg-light text-dark mx-1" href="{{ site.paginate_path | relative_url | replace: ':num', paginator.total_pages }}" aria-label="Last">
-                                <i class="bi bi-chevron-double-right"></i>
-                            </a>
-                        </li>
-                        {% endif %}
-                    </ul>
-                </nav>
+                {% if site.posts.size > 5 %}
+                <div class="mt-5 text-center">
+                    <button type="button" class="btn btn-outline-dark rounded-pill px-4" id="load-more-posts">Load more</button>
+                </div>
                 {% endif %}
+                <noscript>
+                    <style>
+                        #post-list-container .post-list-item[hidden] { display: grid !important; }
+                        #load-more-posts { display: none !important; }
+                    </style>
+                </noscript>
             </div>
             
             <div class="col-lg-10 mx-auto" id="filtered-posts-container" style="display: none;">
@@ -178,10 +122,24 @@ image:
         const defaultContainer = document.getElementById('post-list-container');
         const filteredContainer = document.getElementById('filtered-posts-container');
         const postCountLabel = document.getElementById('post-count-label');
+        const loadMoreButton = document.getElementById('load-more-posts');
         const totalPosts = {{ site.posts | size }};
         let cachedPosts = null;
 
         if (!filterBtns.length || !defaultContainer || !filteredContainer) return;
+
+        if (loadMoreButton) {
+            loadMoreButton.addEventListener('click', function() {
+                const hiddenPosts = defaultContainer.querySelectorAll('.post-list-item[hidden]');
+                Array.from(hiddenPosts).slice(0, POSTS_PER_PAGE).forEach(post => {
+                    post.hidden = false;
+                });
+
+                if (!defaultContainer.querySelector('.post-list-item[hidden]')) {
+                    loadMoreButton.hidden = true;
+                }
+            });
+        }
 
         function updateCount(count) {
             if (postCountLabel) {
@@ -221,55 +179,34 @@ image:
             return article;
         }
 
-        function renderFilteredPage(matchingPosts, page) {
-            const totalPages = Math.ceil(matchingPosts.length / POSTS_PER_PAGE);
-            const start = (page - 1) * POSTS_PER_PAGE;
-            const end = start + POSTS_PER_PAGE;
-
+        function renderFilteredPosts(matchingPosts) {
             filteredContainer.innerHTML = '';
-
-            matchingPosts.slice(start, end).forEach(post => {
+            let visibleCount = Math.min(POSTS_PER_PAGE, matchingPosts.length);
+            matchingPosts.slice(0, visibleCount).forEach(post => {
                 filteredContainer.appendChild(createPostElement(post));
             });
 
-            if (totalPages > 1) {
-                const nav = document.createElement('nav');
-                nav.setAttribute('aria-label', 'Filtered page navigation');
-                nav.className = 'mt-5';
-                let paginationHTML = '<ul class="pagination justify-content-center">';
+            if (matchingPosts.length > visibleCount) {
+                const buttonContainer = document.createElement('div');
+                buttonContainer.className = 'mt-5 text-center';
 
-                if (page > 1) {
-                    paginationHTML += '<li class="page-item"><button class="page-link rounded-circle border-0 bg-light text-dark mx-1 filtered-page-btn" data-page="1" aria-label="First"><i class="bi bi-chevron-double-left"></i></button></li>';
-                    paginationHTML += '<li class="page-item"><button class="page-link rounded-circle border-0 bg-light text-dark mx-1 filtered-page-btn" data-page="' + (page - 1) + '" aria-label="Previous"><i class="bi bi-chevron-left"></i></button></li>';
-                }
-
-                let startPage = Math.max(1, page - 1);
-                let endPage = Math.min(totalPages, startPage + 3);
-                if (endPage - startPage < 3) startPage = Math.max(1, endPage - 3);
-
-                for (let i = startPage; i <= endPage; i++) {
-                    if (i === page) {
-                        paginationHTML += '<li class="page-item active" aria-current="page"><span class="page-link rounded-circle border-0 bg-dark text-white mx-1">' + i + '</span></li>';
-                    } else {
-                        paginationHTML += '<li class="page-item"><button class="page-link rounded-circle border-0 bg-light text-dark mx-1 filtered-page-btn" data-page="' + i + '">' + i + '</button></li>';
-                    }
-                }
-
-                if (page < totalPages) {
-                    paginationHTML += '<li class="page-item"><button class="page-link rounded-circle border-0 bg-light text-dark mx-1 filtered-page-btn" data-page="' + (page + 1) + '" aria-label="Next"><i class="bi bi-chevron-right"></i></button></li>';
-                    paginationHTML += '<li class="page-item"><button class="page-link rounded-circle border-0 bg-light text-dark mx-1 filtered-page-btn" data-page="' + totalPages + '" aria-label="Last"><i class="bi bi-chevron-double-right"></i></button></li>';
-                }
-
-                paginationHTML += '</ul>';
-                nav.innerHTML = paginationHTML;
-                filteredContainer.appendChild(nav);
-
-                filteredContainer.querySelectorAll('.filtered-page-btn').forEach(btn => {
-                    btn.addEventListener('click', function() {
-                        renderFilteredPage(matchingPosts, parseInt(this.getAttribute('data-page')));
-                        window.scrollTo({ top: filteredContainer.offsetTop - 100, behavior: 'smooth' });
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'btn btn-outline-dark rounded-pill px-4';
+                button.textContent = 'Load more';
+                button.addEventListener('click', function() {
+                    matchingPosts.slice(visibleCount, visibleCount + POSTS_PER_PAGE).forEach(post => {
+                        filteredContainer.insertBefore(createPostElement(post), buttonContainer);
                     });
+                    visibleCount = Math.min(visibleCount + POSTS_PER_PAGE, matchingPosts.length);
+
+                    if (visibleCount === matchingPosts.length) {
+                        buttonContainer.remove();
+                    }
                 });
+
+                buttonContainer.appendChild(button);
+                filteredContainer.appendChild(buttonContainer);
             }
         }
 
@@ -313,7 +250,7 @@ image:
                     if (matchingPosts.length === 0) {
                         filteredContainer.innerHTML = '<div class="text-center text-muted py-5">No posts found in this category.</div>';
                     } else {
-                        renderFilteredPage(matchingPosts, 1);
+                        renderFilteredPosts(matchingPosts);
                     }
                 }
             });

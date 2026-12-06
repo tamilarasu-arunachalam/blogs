@@ -131,3 +131,103 @@ collections:
             hint: "70-160 characters. Summarize the page and give a reason to click."
             pattern: ['^.{70,160}$', 'Must be 70-160 characters']
           - {label: "Body", name: "body", widget: "markdown"}
+
+  - name: "tool-pages"
+    label: "Tool Pages"
+    files:
+      - name: "tools"
+        label: "Tools Listing"
+        file: "tools.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/tools"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "Body", name: "body", widget: "markdown"}
+      - name: "html-to-markdown"
+        label: "HTML to Markdown"
+        file: "html-to-markdown.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "SEO title", name: "seo_title", widget: "string", required: false}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/html-to-markdown"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "Meta keywords", name: "meta_keywords", widget: "list", required: false, field: {label: "Keyword", name: "keyword", widget: "string"}}
+          - {label: "Redirect from", name: "redirect_from", widget: "list", required: false, field: {label: "Old URL", name: "url", widget: "string"}}
+          - label: "FAQs"
+            name: "faq"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "Question", name: "question", widget: "string"}
+              - {label: "Answer", name: "answer", widget: "text"}
+          - {label: "Body", name: "body", widget: "markdown"}
+      - name: "text-to-file"
+        label: "Text to File"
+        file: "text-to-file.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "SEO title", name: "seo_title", widget: "string", required: false}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/text-to-file"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "Meta keywords", name: "meta_keywords", widget: "list", required: false, field: {label: "Keyword", name: "keyword", widget: "string"}}
+          - {label: "Redirect from", name: "redirect_from", widget: "list", required: false, field: {label: "Old URL", name: "url", widget: "string"}}
+          - label: "FAQs"
+            name: "faq"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "Question", name: "question", widget: "string"}
+              - {label: "Answer", name: "answer", widget: "text"}
+          - {label: "Body", name: "body", widget: "markdown"}
+      - name: "whatsapp-link-generator"
+        label: "WhatsApp Link Generator"
+        file: "whatsapp-link-generator.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "SEO title", name: "seo_title", widget: "string", required: false}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/whatsapp-link-generator"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "Meta keywords", name: "meta_keywords", widget: "list", required: false, field: {label: "Keyword", name: "keyword", widget: "string"}}
+          - {label: "Redirect from", name: "redirect_from", widget: "list", required: false, field: {label: "Old URL", name: "url", widget: "string"}}
+          - label: "FAQs"
+            name: "faq"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "Question", name: "question", widget: "string"}
+              - {label: "Answer", name: "answer", widget: "text"}
+          - {label: "Body", name: "body", widget: "markdown"}
+      - name: "permalink-generator"
+        label: "Permalink Generator"
+        file: "permalink.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "SEO title", name: "seo_title", widget: "string", required: false}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/permalink-generator"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "Meta keywords", name: "meta_keywords", widget: "list", required: false, field: {label: "Keyword", name: "keyword", widget: "string"}}
+          - {label: "Redirect from", name: "redirect_from", widget: "list", required: false, field: {label: "Old URL", name: "url", widget: "string"}}
+          - label: "FAQs"
+            name: "faq"
+            widget: "list"
+            required: false
+            fields:
+              - {label: "Question", name: "question", widget: "string"}
+              - {label: "Answer", name: "answer", widget: "text"}
+          - {label: "Body", name: "body", widget: "markdown"}
+      - name: "tube-flash-kit"
+        label: "Tube Flash Kit"
+        file: "tube-flask-kit.html"
+        fields:
+          - {label: "Layout", name: "layout", widget: "hidden", default: "default"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "SEO title", name: "seo_title", widget: "string", required: false}
+          - {label: "Permalink", name: "permalink", widget: "hidden", default: "/tube-flask-kit"}
+          - {label: "Meta description", name: "description", widget: "text", required: false}
+          - {label: "YouTube embed", name: "lite_youtube", widget: "boolean", required: false}
+          - {label: "Body", name: "body", widget: "markdown"}

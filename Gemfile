@@ -10,8 +10,6 @@ gem "tzinfo-data", platforms: %i[mingw mswin x64_mingw jruby]
 
 gem "jekyll-seo-tag"
 
-gem "jekyll-paginate"
-
 gem "jekyll-sitemap"
 
 gem "jekyll-feed"

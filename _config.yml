@@ -13,15 +13,10 @@ github_username:  tamilarasu-arunachalam
 markdown: kramdown
 permalink: /:title.html
 plugins:
-  - jekyll-paginate
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
   - jekyll-minifier
-
-# Pagination settings
-paginate: 5
-paginate_path: "/page:num/"
 
 # SEO Schema Advanced
 google_search_console: 
