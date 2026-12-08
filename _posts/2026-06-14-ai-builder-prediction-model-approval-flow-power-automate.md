@@ -10,7 +10,8 @@ meta_keywords: Power Automate Dataverse prediction, smart approval workflow, AI-
 category: Power Automate
 read_time: 10 mins
 published: true
-redirect_from: []
+redirect_from:
+  - /smart-approval-system-with-prediction-model-power-automate.html
 ---
 
 In this AI era, traditional approvals no longer make sense. Approvals play a major role everywhere, but they often require follow-ups and reminders to get things sorted. To address this, I planned to build a smart approval system using Dataverse, AI Builder, and Power Automate. This is a small prototype, but it can be extended to a larger solution.
