@@ -8,7 +8,7 @@ image: assets/images/066/img_be2a5971b6.gif
 description: Learn how to hide sensitive data in Power Automate run history using Secure Inputs and Outputs to protect API requests, responses and confidential information.
 meta_keywords: secure inputs power automate, secure outputs power automate, sensitive data power automate, power automate settings, prevent data expose power automate, power automate data security
 category: Power Automate
-read_time: ''
+read_time: 5 mins
 published: true
 redirect_from:
   - /hide-sensitive-data-in-power-automate.html
