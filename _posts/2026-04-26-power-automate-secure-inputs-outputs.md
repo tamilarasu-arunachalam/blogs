@@ -10,7 +10,8 @@ meta_keywords: secure inputs power automate, secure outputs power automate, sens
 category: Power Automate
 read_time: ''
 published: true
-redirect_from: []
+redirect_from:
+  - /hide-sensitive-data-in-power-automate.html
 ---
 
 There was a moment while debugging a Power Automate flow when something unexpected showed up. Instead of just checking an error, the entire API request and response data were visible in the run history. It included sensitive details that should never be exposed so easily. That’s when the importance of secure inputs and outputs became very real.
