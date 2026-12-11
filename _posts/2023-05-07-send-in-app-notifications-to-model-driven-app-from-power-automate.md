@@ -1,13 +1,16 @@
 ---
 layout: post
 post_id: '017'
-title: Send In-app Notifications to Model Driven App from Power Automate
+title: Implement In-App Notifications in Model-Driven Apps Using Power Automate
+seo_title: In-App Notifications to Dynamics 365 CE Using Power Automate
 date: 2023-05-07 12:30:00 +0000
 image: assets/images/017/img_bd5fd7ae90.png
-description: ''
-meta_keywords: In-App Notifications model driven apps, In-App Notifications dynamics 365 ce, In-App Notifications power automate,
+description: Learn how to create and send in-app notifications to Dynamics 365 model-driven apps using Power Automate, Dataverse Notifications and navigation actions.
+meta_keywords: In-App Notifications model driven apps, In-App Notifications dynamics 365 CRM, In-App Notifications power automate, Power Automate in-app notifications Dynamics 365
 category: Dynamics 365 CE
 read_time: ''
+published: true
+redirect_from: []
 categories:
   - Model Driven Apps
   - Dynamics 365 CRM Online
