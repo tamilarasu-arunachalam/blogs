@@ -32,7 +32,7 @@ On the next page, select the columns **Amount**, **Department**, **Priority**, a
 
 Train the model and publish it so that it can be used in Power Automate. Make sure the model is successfully trained and published.
 
-Then, create an instant flow with the Dataverse trigger **“When a record is added”** for the **ApprovalRequests** table. Add the next action as AI Builder, select the trained model, and map the required inputs from the trigger outputs.
+Then, create an instant flow with the Dataverse trigger **“When a record is added”** for the **ApprovalRequests** table. Add the next action as AI Builder, select the trained model, and map the required inputs from the trigger outputs. When handling confidential information in approval workflows, it is important to protect sensitive data from being exposed in flow run history. Power Automate provides Secure Inputs and Secure Outputs settings to hide sensitive action data. Learn [how to protect sensitive data in Power Automate Flow using Secure Inputs and Outputs](https://tamilarasu.blog/power-automate-secure-inputs-outputs.html).
 
 You can refer to the workflow diagram below to implement the Power Automate flow.
 
