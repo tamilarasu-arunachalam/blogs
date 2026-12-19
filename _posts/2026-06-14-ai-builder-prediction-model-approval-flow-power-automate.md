@@ -34,6 +34,8 @@ Train the model and publish it so that it can be used in Power Automate. Make su
 
 Then, create an instant flow with the Dataverse trigger **“When a record is added”** for the **ApprovalRequests** table. Add the next action as AI Builder, select the trained model, and map the required inputs from the trigger outputs. When handling confidential information in approval workflows, it is important to protect sensitive data from being exposed in flow run history. Power Automate provides Secure Inputs and Secure Outputs settings to hide sensitive action data. Learn [how to protect sensitive data in Power Automate Flow using Secure Inputs and Outputs](https://tamilarasu.blog/power-automate-secure-inputs-outputs.html).
 
+Power Automate provides retry policies to handle temporary failures when an action encounters issues such as network interruptions or service timeouts. Configuring the right retry policy helps make your approval workflows more reliable and reduces unnecessary failures. Learn [how to configure retry policies in Power Automate to handle these situations effectively](https://tamilarasu.blog/retry-policy-in-power-automate.html).
+
 You can refer to the workflow diagram below to implement the Power Automate flow.
 
 ![Power Automate flow diagram showing AI-based approval routing logic](https://cdn-images-1.medium.com/max/800/1*vKmT70O6noC7q8zapKtDiQ.png)
