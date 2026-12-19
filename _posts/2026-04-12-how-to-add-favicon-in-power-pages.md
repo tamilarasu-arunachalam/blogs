@@ -12,6 +12,7 @@ read_time: ''
 published: true
 redirect_from:
   - /2026/04/how-to-add-favicon-in-power-pages.html
+  - /how-to-add-a-favicon-in-power-pages.html
 categories:
   - Power Pages
   - Power Portal
