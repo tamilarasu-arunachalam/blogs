@@ -9,6 +9,9 @@ description: ''
 meta_keywords: ''
 category: Dynamics 365 CE
 read_time: ''
+published: true
+redirect_from:
+  - /how-to-filter-subgrid-based-on-parent- record-fields-on-tab-switch-in-model- driven-apps.html
 categories:
   - Dynamics 365 CE
   - Dynamics 365 CRM Online
