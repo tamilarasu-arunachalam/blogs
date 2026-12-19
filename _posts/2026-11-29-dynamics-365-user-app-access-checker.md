@@ -10,7 +10,8 @@ meta_keywords: Dynamics 365 App Access Checker, Dynamics 365 app access, Dynamic
 category: Dynamics 365 CE
 read_time: 10 mins
 published: true
-redirect_from: []
+redirect_from:
+  - /dynamics-365-user-app-access-checker.html.html
 ---
 
 Some days back, a user reported a Dynamics 365 app access issue where they could no longer see a model-driven app in the app drawer. I checked and confirmed that, somehow, they had lost access. After granting access again, the issue was resolved.
