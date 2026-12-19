@@ -2,15 +2,16 @@
 layout: post
 post_id: '082'
 title: How to Clone Dataverse Records with Power Fx in Model-Driven Apps
+seo_title: ''
 date: 2026-08-23 23:11:00 +0530
 image: assets/images/082/clone-record-powerfx-featured.png
-description: "Clone Dataverse records in model-driven apps with Power Fx and command buttons, including related child records."
+description: Clone Dataverse records in model-driven apps with Power Fx and command buttons, including related child records.
 meta_keywords: Power Fx clone record, Model Driven App clone record, Dataverse clone record, Clone Account Power Fx, Clone Child Records Dataverse, Clone Records PowerFx Dynamics 365 CRM, Clone Account PowerFx Command bar
 category: Dataverse
 read_time: 10 mins
 published: true
 redirect_from:
-  - /how-to-clone-dataverse-records-with-power-fx-in-model-driven-apps.html
+  - /how-to-clone-dataverse-records-with- power-fx-in-model-driven-apps.html
 ---
 
 If you or someone in your role has to create the same kind of records manually multiple times, you may have already hated doing it. So, I came up with something to solve this problem.
