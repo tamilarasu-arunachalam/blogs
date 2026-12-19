@@ -2,11 +2,16 @@
 layout: post
 post_id: '065'
 title: How to Unit Test Dynamics 365 CRM JavaScript using QUnit?
+seo_title: ''
 date: 2026-04-19 17:41:00 +0000
 image: assets/images/065/img_508a786ff1.gif
 description: ''
 meta_keywords: Unit Testing Dynamics 365 CE, Unit Testing Power Platform, Unit Testing Dynamics 365 CRM, Microsoft Dynamics Unit Testing, Dynamics 365 CRM QUnit
 category: Dynamics 365 CE
+read_time: ''
+published: true
+redirect_from:
+  - /how-to-unit-test-dynamics-365-crm- javascript-using-qunit.html
 categories:
   - Unit Testing
   - JavaScript
