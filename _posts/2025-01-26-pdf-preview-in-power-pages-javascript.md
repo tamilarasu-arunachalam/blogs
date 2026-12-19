@@ -1,13 +1,25 @@
 ---
-post_id: "040"
 layout: post
-title: "Inline Documents Preview in Power Pages using JavaScript"
-description: "Preview Dataverse documents directly in Power Pages without third-party libraries using an embedded document viewer."
+post_id: '040'
+title: How to Implement Inline PDF Preview in Power Pages Using JavaScript
+seo_title: PDF Preview in Power Pages Using JavaScript with Liquid Code
 date: 2025-01-26 17:41:00 +0000
-category: Power Pages
 image: assets/images/040/img_9fa686f603.png
-categories: ["Power Portal", "Power Pages", "JavaScript", "HTML", "Dataverse"]
+description: Learn how to implement inline PDF preview in Power Pages using JavaScript. Follow this step-by-step guide to display PDF documents without downloading them.
+meta_keywords: ''
+category: Power Pages
+read_time: ''
+published: true
+redirect_from:
+  - /inline-documents-preview-in-power-pages-using-javascript.html
+categories:
+  - Power Portal
+  - Power Pages
+  - JavaScript
+  - HTML
+  - Dataverse
 ---
+
 In this blog post, I’ll Walk you through the steps to preview documents directly inside Power Pages without relying on any third-party libraries. For this demonstration, I’ve created a Power Pages site named **ClaimBuddy**, and we’ll utilize the Dataverse to store and manage our data.
 
 Let’s dive in!
