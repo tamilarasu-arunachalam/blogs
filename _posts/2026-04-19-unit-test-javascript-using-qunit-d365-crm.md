@@ -8,7 +8,7 @@ image: assets/images/065/img_508a786ff1.gif
 description: ''
 meta_keywords: Unit Testing Dynamics 365 CE, Unit Testing Power Platform, Unit Testing Dynamics 365 CRM, Microsoft Dynamics Unit Testing, Dynamics 365 CRM QUnit
 category: Dynamics 365 CE
-read_time: ''
+read_time: 10 mins
 published: true
 redirect_from:
   - /how-to-unit-test-dynamics-365-crm- javascript-using-qunit.html
