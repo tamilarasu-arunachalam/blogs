@@ -2,11 +2,16 @@
 layout: post
 post_id: '057'
 title: Server Logic in Power Pages Explained with Real Time API Example
+seo_title: ''
 date: 2026-01-04 17:41:00 +0000
 image: assets/images/057/img_7f5da6a23f.gif
 description: ''
 meta_keywords: ''
 category: Power Pages
+read_time: ''
+published: true
+redirect_from:
+  - /server-logic-in-power-pages-explained- with-real-time-api-example.html
 categories:
   - Power Pages
   - HTML
