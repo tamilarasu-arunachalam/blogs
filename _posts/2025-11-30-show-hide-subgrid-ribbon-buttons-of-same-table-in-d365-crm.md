@@ -8,7 +8,7 @@ image: assets/images/053/img_72426d992d.gif
 description: ''
 meta_keywords: ''
 category: Dynamics 365 CE
-read_time: ''
+read_time: 10 mins
 published: true
 redirect_from:
   - /show-hide-ribbon-buttons-for-subgrids-of- the-same-table-in-model-driven-apps.html
