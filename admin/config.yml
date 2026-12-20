@@ -23,11 +23,15 @@ collections:
     fields:
       - {label: "Layout", name: "layout", widget: "hidden", default: "post"}
       - {label: "Post ID", name: "post_id", widget: "string"}
-      - {label: "Title", name: "title", widget: "string"}
-      - label: "SEO title"
+      - label: "H1"
+        name: "title"
+        widget: "string"
+        hint: "The main heading displayed at the top of the post."
+      - label: "Title"
         name: seo_title
         widget: string
         required: false
+        hint: "The browser/tab and search-result title. Falls back to the H1 title when empty."
         pattern: ['^.{1,60}$', 'Keep under 60 characters']
       - label: "Publish Date"
         name: "date"
