@@ -2,10 +2,10 @@
 layout: post
 post_id: '057'
 title: Server Logic in Power Pages Explained with Real Time API Example
-seo_title: ''
+seo_title: Server Logic in Power Pages with Example
 date: 2026-01-04 17:41:00 +0000
 image: assets/images/057/img_7f5da6a23f.gif
-description: ''
+description: Learn how server logic works in Power Pages with a real-time API example. Explore practical implementation steps to build dynamic, data-driven web apps.
 meta_keywords: ''
 category: Power Pages
 read_time: ''
@@ -109,6 +109,10 @@ And the resultant page is like the below screenshot
 After working with Server Logic, it clearly feels like a much-needed improvement for Power Pages. It removes the fear of exposing sensitive data such as client secrets, tokens, or transaction details.
 
 This is especially useful for scenarios like payment integrations, ERP connections, or secure CRM data access. Even though the feature is still in preview, it already adds strong value. With future updates like better debugging tools, Liquid support, and easier testing, Server Logic has the potential to become a core building block for secure Power Pages solutions.
+
+### To Explore More
+
+Beyond server logic, Power Pages offers more ways to build dynamic applications. Explore the [$pages client API in Power Pages](https://tamilarasu.blog/client-api-power-pages-crud-guide.html) for client-side functionality or see how to perform [CRUD operations in Power Pages with Firebase](https://tamilarasu.blog/integrate-power-pages-with-firebase-example-crud.html). Both are useful topics to explore as you build more interactive Power Pages solutions.
 
 ### References:
 
