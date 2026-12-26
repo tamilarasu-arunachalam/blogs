@@ -5,9 +5,12 @@ title: 'Power Pages WebAPI with $pages Client API: Modern Dataverse CRUD Impleme
 seo_title: Power Pages CRUD with the $pages Client API
 date: 2026-02-15 17:41:00 +0000
 image: assets/images/060/img_25db1d708c.gif
-description: ''
+description: Explore Client APIs in Power Pages with practical insights on data interactions, page customization, and building responsive, dynamic portal experiences.
 meta_keywords: ''
 category: Power Pages
+read_time: 10 mins
+published: true
+redirect_from: []
 categories:
   - Power Pages
   - Power Portal
@@ -135,9 +138,15 @@ Below is the image after the appointment is booked
 
 [![]({{ site.baseurl }}/assets/images/060/img_0d02769f61.png)]({{ site.baseurl }}/assets/images/060/img_0d02769f61.png)
 
+### What's Next with Power Pages?
+
+Client APIs are just the beginning of what you can achieve with Power Pages. If you're looking to explore more, check out my guides on [Server Logic in Power Pages](https://tamilarasu.blog/server-logic-power-pages-with-example.html) for server-side functionality and [Power Pages CRUD Operations with Firebase](https://tamilarasu.blog/integrate-power-pages-with-firebase-example-crud.html) for working with external data sources.
+
+You can also explore [Summarizing Data Using APIs in Power Pages](https://tamilarasu.blog/data-summarization-api-power-pages.html) to learn another practical way to work with API data.
+
 ## References
 
--   [Power Pages Client APIs Overview (preview) | Microsoft Learn](https://learn.microsoft.com/en-us/power-pages/configure/client-api)
--   [Power Pages Client API supported controls (preview) | Microsoft Learn](https://learn.microsoft.com/en-us/power-pages/configure/client-api-controls)
+-   [Power Pages Client APIs Overview (preview) - Microsoft Learn](https://learn.microsoft.com/en-us/power-pages/configure/client-api)
+-   [Power Pages Client API supported controls (preview) - Microsoft Learn](https://learn.microsoft.com/en-us/power-pages/configure/client-api-controls)
 
 Have a great day!
