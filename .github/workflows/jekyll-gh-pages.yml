@@ -32,6 +32,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Validate posts
@@ -41,6 +43,11 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Generate sitemap
+        uses: cicirello/generate-sitemap@v1
+        with:
+          base-url-path: https://tamilarasu.blog/
+          path-to-root: ./_site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
