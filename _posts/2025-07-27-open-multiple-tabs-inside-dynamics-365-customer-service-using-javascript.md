@@ -56,7 +56,7 @@ Opening Multiple Case(s) at once a command button is clicked. Let's say an agent
         -   Refer the below link to know how to create or customize the command buttons [https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/use-command-designer](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/use-command-designer)
     -   I have configured a button which will execute the JavaScript function when clicked.  
 
-        [![configure command button model driven apps]({{ site.baseurl }}/assets/images/049/img_5799897ed4.png)]({{ site.baseurl }}/assets/images/049/img_5799897ed4.png)
+[![configure command button model driven apps]({{ site.baseurl }}/assets/images/049/img_5799897ed4.png)]({{ site.baseurl }}/assets/images/049/img_5799897ed4.png)
 
         -   As the function requires a parameter, add the parameter "**SelectedControlSelectedItemIds**". The button's visbility is based on the record selection, If one or more records will be selected, the button is visible otherwise it is hidden.  
 
