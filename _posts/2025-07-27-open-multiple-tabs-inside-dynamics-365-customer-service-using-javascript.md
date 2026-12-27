@@ -49,6 +49,7 @@ Opening Multiple Case(s) at once a command button is clicked. Let's say an agent
 
 1.  Create a Web Resource
     - I have created a JavaScript web resource which have a function named OpenNewWorkspaceTab. It will accept only one parameter which is **SelectedControlSelectedItemIds**. Below is the code.
+\<script src="https://gist.github.com/tamilarasu-arunachalam/c599616a46188475789d7f4853ba76b9.js">&#60;/script>
     - Save and Publish the Web Resource
 2.  Create and Configure the Button:
     -   First of all, create a command button named "**Open in New Tab**" in the maker portal.  
@@ -64,7 +65,7 @@ Opening Multiple Case(s) at once a command button is clicked. Let's say an agent
 - I have did that using the Show on condition from formula option in Visibility field. And add the below formula to make the button visible based on condition.(Refer the formula bar in the above image for the same)
 
 ```jsx
-    CountRows(Self.Selected.AllItems)>0
+CountRows(Self.Selected.AllItems)>0
 ```
 
 - Save and Publish the editor.  
