@@ -88,6 +88,12 @@ If ok is clicked, it will open the new tabs.
 
 I hope this workaround makes navigating the Customer Service Workspace a bit easier for you. It’s a great approach when you’re dealing with just a few records. But if the number of records gets too high, it could slow things down. Also, from what I’ve heard, there might be a limit on how many tabs you can open in the workspace - so it’s a good idea to use this method thoughtfully.  
 
+### Similar Customizations
+
+Opening multiple workspace tabs using JavaScript in Dynamics 365 Customer Service is useful when working with different records in the same session. But what if you also need to duplicate records or manage relationships between them?
+
+For those scenarios, How to [Clone Dataverse Records with Power Fx](https://tamilarasu.blog/clone-dataverse-records-power-fx-mda.html) in Model-Driven Apps and [Clone a record in Dynamics 365 CE using JavaScript](https://tamilarasu.blog/clone-record-dynamics-365-ce-using-javascript.html) cover two different approaches to record cloning. You can also explore [Associate and Disassociate Records in Dynamics 365 using XRM WebAPI](https://tamilarasu.blog/associate-disassociate-records-using-javascript-webapi-d365.html) (JavaScript) for managing record relationships.
+
 ### **References:**
 
 - [Pass Page Data to Ribbon Actions in Model-Driven Apps — Power Apps -Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/pass-data-page-parameter-ribbon-actions#grid-values)
