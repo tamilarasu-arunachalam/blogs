@@ -2,11 +2,15 @@
 layout: post
 post_id: '061'
 title: Implement Data Summarization API for Dataverse in Power Pages
+seo_title: ''
 date: 2026-03-15 17:41:00 +0000
 image: assets/images/061/img_7130141458.gif
 description: ''
 meta_keywords: ''
 category: Power Pages
+read_time: ''
+published: true
+redirect_from: []
 categories:
   - Power Pages
   - Power Portal
@@ -98,6 +102,12 @@ This approach helps portal users quickly understand the important information fr
 ## Conclusion
 
 This feature is especially useful when working with records that contain large amounts of text, helping users quickly understand key information. As AI capabilities continue to evolve within the Power Platform, features like this will make Power Pages portals more intelligent and user friendly.
+
+### Exploring More in Power Pages
+
+Implementing the Data Summarization API in Power Pages is a useful way to work with aggregated Dataverse data. But when building real-world Power Pages applications, you may also need to interact with individual records or connect to external data sources.
+
+If you're exploring these scenarios, [Power Pages Client API](https://tamilarasu.blog/client-api-power-pages-crud-guide.html) guide covers client-side API capabilities, while [Power pages CRUD with Firebase backend](https://tamilarasu.blog/integrate-power-pages-with-firebase-example-crud.html) takes a different approach by working with data stored outside Dataverse. Both topics are worth understanding as you build more flexible Power Pages solutions.
 
 ## References
 
