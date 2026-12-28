@@ -2,13 +2,13 @@
 layout: post
 post_id: '054'
 title: How to Set Up Google Authentication in Power Pages (Beginner Guide)?
-seo_title: ''
+seo_title: Set Up Google Authentication in Power Pages
 date: 2025-12-07 17:41:00 +0000
 image: assets/images/054/img_f190a8922a.gif
-description: ''
+description: Learn how to set up Google Authentication in Power Pages with a step-by-step guide to configuring Google sign-in for secure and seamless user access.
 meta_keywords: ''
 category: Power Pages
-read_time: ''
+read_time: 10 mins
 published: true
 redirect_from:
   - /2025/12/set-up-google-authentication-in-power-pages.html
@@ -74,6 +74,12 @@ Now return to Power Pages to complete the configuration.
 ![Restart Site]({{ site.baseurl }}/assets/images/054/img_6d9efea19e.png)-   Navigate to [admin.powerplatform.com](https://admin.powerplatform.com), go to Power Pages → Site Settings and click **Restart Site**.
 ![Test Login]({{ site.baseurl }}/assets/images/054/img_92ca0319d0.png)-   Once the site restarts, navigate to the sign-in page and click the **Sign in with Google** button.
 ![After Sign-In]({{ site.baseurl }}/assets/images/054/img_b04b1f7501.png)
+
+### What's Next?
+
+Once you've configured Google Authentication in Power Pages, the next step is making the sign-in experience feel consistent with the rest of your website. [Customizing the Sign-In Page in Power Pages](https://tamilarasu.blog/customize-signin-page-power-pages.html) is a useful place to start if you want to improve how users interact with your login page.
+
+And once users are signed in, you can focus on how information is presented. Build [Stunning Dashboard in Power Pages](https://tamilarasu.blog/built-stunning-admin-dashboard-power-pages.html) with Charts and Graphs explores creating visual dashboards to make data easier to understand.
 
 ### References
 
