@@ -75,6 +75,12 @@ Now return to Power Pages to complete the configuration.
 ![Test Login]({{ site.baseurl }}/assets/images/054/img_92ca0319d0.png)-   Once the site restarts, navigate to the sign-in page and click the **Sign in with Google** button.
 ![After Sign-In]({{ site.baseurl }}/assets/images/054/img_b04b1f7501.png)
 
+### What's Next?
+
+Once you've configured Google Authentication in Power Pages, the next step is making the sign-in experience feel consistent with the rest of your website. [Customizing the Sign-In Page in Power Pages](https://tamilarasu.blog/customize-signin-page-power-pages.html) is a useful place to start if you want to improve how users interact with your login page.
+
+And once users are signed in, you can focus on how information is presented. Build [Stunning Dashboard in Power Pages](https://tamilarasu.blog/built-stunning-admin-dashboard-power-pages.html) with Charts and Graphs explores creating visual dashboards to make data easier to understand.
+
 ### References
 
 -   [Set up Google Provider – Microsoft Learn](https://learn.microsoft.com/en-us/power-pages/security/authentication/oauth2-google)
