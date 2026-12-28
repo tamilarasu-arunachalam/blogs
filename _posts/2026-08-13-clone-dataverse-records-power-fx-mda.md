@@ -2,7 +2,7 @@
 layout: post
 post_id: '082'
 title: How to Clone Dataverse Records with Power Fx in Model-Driven Apps
-seo_title: ''
+seo_title: Clone Dataverse Records in Model-Driven Apps using Power FX
 date: 2026-08-23 23:11:00 +0530
 image: assets/images/082/clone-record-powerfx-featured.png
 description: Clone Dataverse records in model-driven apps with Power Fx and command buttons, including related child records.
@@ -24,7 +24,7 @@ However, there is another way to achieve this. Yes, we can use **Power Fx** inst
 
 As a demonstration, I created a command button named **Clone Account** on the Account form. In the action, select **Run Formula** and click **Open Formula Bar**. Once the formula bar opens, use the Power Fx code below, then save and publish it.
 
-If you want to clone a record along with its child records, you can do that as well. For example, if you want to clone an order along with the same set of products, you can use the Power Fx code below to achieve that.
+If you want to clone a record along with its child records, you can do that as well. There is a concept called [association and disassociation of records in Dataverse](https://tamilarasu.blog/associate-disassociate-records-using-javascript-webapi-d365.html) where a parent record is related to single or multiple child records. For example, if you want to clone an order(parent) along with the same set of products(child), you can use the Power Fx code below to achieve that. 
 
 Refer to the GIF below for a demonstration.
 
