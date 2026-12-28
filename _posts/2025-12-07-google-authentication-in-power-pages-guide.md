@@ -2,13 +2,13 @@
 layout: post
 post_id: '054'
 title: How to Set Up Google Authentication in Power Pages (Beginner Guide)?
-seo_title: ''
+seo_title: Set Up Google Authentication in Power Pages
 date: 2025-12-07 17:41:00 +0000
 image: assets/images/054/img_f190a8922a.gif
-description: ''
+description: Learn how to set up Google Authentication in Power Pages with a step-by-step guide to configuring Google sign-in for secure and seamless user access.
 meta_keywords: ''
 category: Power Pages
-read_time: ''
+read_time: 10 mins
 published: true
 redirect_from:
   - /2025/12/set-up-google-authentication-in-power-pages.html
