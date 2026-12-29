@@ -1,11 +1,11 @@
 ---
 layout: post
 post_id: '032'
-title: Automatically Recalculate Rollup fields using JavaScript in Dynamics 365 CE
-seo_title: Recalculate Dataverse Rollup Fields with JavaScript
+title: How to Recalculate Dynamics 365 Rollup Fields Automatically
+seo_title: Recalculate Rollup Fields with JavaScript in Dynamics 365 CE
 date: 2023-12-30 17:41:00 +0000
 image: assets/images/032/img_6323eb129c.png
-description: Recalculate Dynamics 365 CE rollup fields with JavaScript instead of waiting for the automatic hourly refresh.
+description: Don't wait an hour for Dynamics 365 rollup fields to update. Recalculate them with JavaScript and the CalculateRollupField function. Follow the setup steps.
 meta_keywords: ''
 category: Dynamics 365 CE
 read_time: 10 mins
@@ -32,9 +32,8 @@ The value doesn't update instantly. A system job recalculates it on a schedule. 
 
 [![]({{ site.baseurl }}/assets/images/032/img_d00acac10d.png)]({{ site.baseurl }}/assets/images/032/img_d00acac10d.png)
 
-    The automatic recalculation is contingent upon a system job running in the background of the CRM. In this article, we will explore the process of triggering a recalculation of roll-up fields using sub-grid events.
-
--   I have created a custom whole number field in accounts entity named No of Contacts and set the behaviour as rollup. 
+- The automatic recalculation is working upon a system job running in the background of the CRM. In this article, we will explore the process of triggering a recalculation of roll-up fields using sub-grid events.
+- I have created a custom whole number field in accounts entity named No of Contacts and set the behavior as rollup. 
 
 [![]({{ site.baseurl }}/assets/images/032/img_9acfb92e2a.png)]({{ site.baseurl }}/assets/images/032/img_9acfb92e2a.png)
 
