@@ -44,7 +44,15 @@ Your flow will be looking like the below screenshot
 
 ![Approval flow structure](https://cdn-images-1.medium.com/max/800/1*uJUWmR3dMirV33fMxCP7WQ.png "Approval flow structure")
 
-References
+### Take Your Automation Further
+
+Auto-approving requests with an AI Builder prediction model is a great way to make Power Automate workflows smarter. But reliable automation also means handling unexpected failures and keeping users informed. 
+
+Understanding the [Retry Policy in Power Automate](https://tamilarasu.blog/retry-policy-in-power-automate.html) can help you manage temporary failures and improve flow reliability.
+
+You can also enhance the user experience with Implement [In-App Notifications in Model-Driven Apps Using Power Automate](https://tamilarasu.blog/dynamics-365-in-app-notifications-power-automate.html), which explores how to keep users informed directly within Dynamics 365 CRM.
+
+### References
 
 - [Use predict action in Power Automate - AI Builder - Microsoft Learn](https://learn.microsoft.com/en-us/ai-builder/predict-action-pwr-automate)
 - [A simple predictive AI Builder model in Power Automate](https://exceltown.com/en/tutorials/power-automate/a-simple-predictive-ai-builder-model-in-power-automate/)
