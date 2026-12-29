@@ -2,14 +2,15 @@
 layout: post
 post_id: '076'
 title: Set Field Recommendations Using JavaScript in Dynamics 365 CE / Model-Driven Apps
-seo_title: JavaScript Field Recommendations in Model-Driven Apps
+seo_title: Field Recommendations in Model-Driven Apps using JavaScript
 date: 2026-07-05 23:11:00 +0530
 image: assets/images/076/recommendation-using-javascript.png
-description: "Show field recommendation notifications in Dynamics 365 CE with JavaScript and the addNotification() method."
+description: Show field recommendation notifications in Dynamics 365 CE with JavaScript and the addNotification() method.
 meta_keywords: addNotification Dynamics 365, Dynamics 365 field recommendation, Recommendation notification Dynamics 365, How to show recommendation notification in Dynamics 365 CE, Using addNotification method in Dynamics 365 Model-Driven Apps, Display field recommendations using JavaScript in Dynamics 365, Dynamics 365 form field recommendation example, Dynamics 365 CE notificationLevel recommendation, How to add field notifications in Model-Driven Apps
 category: Dynamics 365 CE
 read_time: 5 mins
 published: true
+redirect_from: []
 ---
 
 In Dynamics 365 Customer Engagement (CE), we often use **Business Rules** to provide field recommendations. However, there may be scenarios where we need more flexibility and want to display recommendations dynamically using JavaScript.
