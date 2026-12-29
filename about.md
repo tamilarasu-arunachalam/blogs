@@ -1,7 +1,9 @@
 ---
 layout: default
 title: About Me
+seo_title: About Tamilarasu Arunachalam
 permalink: /about
+description: Meet Tamilarasu Arunachalam, a software engineer sharing what he learns about Dynamics 365 CRM, Power Automate and Power Apps. Read his story and say hello.
 redirect_from:
   - /about/
 ---
