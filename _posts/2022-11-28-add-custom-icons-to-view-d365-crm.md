@@ -44,9 +44,9 @@ For setting up icons I have created two web resources named male and female and 
 
 Create another web resource of name custom icon in view and gave type as JScript. Add a function with two parameters `rowData` and `userLCID`.
 
-- `rowData` retrieves the metadata for each row. 
-- `userLCID` gets the Language Code for current user. 
-- First parse the data which we got from the rowData and assign it to a variable. 
+- `rowData` - retrieves the metadata for each row. 
+- `userLCID` - gets the Language Code for current user. 
+- First parse the data which we got from the `rowData` and assign it to a variable. 
 - The field values are inside the data object. we can get the field value by `data.c99_gender_Value(data.fieldname_Value)`.
 
 <script src="https://gist.github.com/tamilarasu-arunachalam/17136d44197416774aaa12ca5ba99bc3.js"></script>
@@ -67,7 +67,7 @@ Navigate to the view and hit refresh button, the icon appears in the gender colu
 
 As of now adding the Web resource to the view option is in classic mode only. This feature may be updated in the upcoming Power Apps releases
 
-Hope this helps you. I have attached the Microsoft documentation for your reference [here](https://learn.microsoft.com/en-us/dynamics365/customerengagement/on-premises/customize/display-custom-icons-instead?view=op-9-1)
+Hope this helps you. I have attached the Microsoft documentation for your reference [here](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/display-custom-icons-instead)
 
 ### Take Your Customization Further
 
