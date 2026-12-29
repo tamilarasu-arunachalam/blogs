@@ -1,7 +1,7 @@
 ---
 layout: post
 post_id: '017'
-title: Implement In-App Notifications in Model-Driven Apps Using Power Automate-
+title: Implement In-App Notifications in Model-Driven Apps Using Power Automate
 seo_title: In-App Notifications to Dynamics 365 CE Using Power Automate
 date: 2023-05-07 12:30:00 +0000
 image: assets/images/017/img_bd5fd7ae90.png
