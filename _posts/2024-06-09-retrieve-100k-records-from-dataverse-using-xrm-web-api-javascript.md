@@ -2,11 +2,16 @@
 layout: post
 post_id: '036'
 title: Retrieve 100K+ records from Dataverse in XRM Web API using JavaScript
+seo_title: ''
 date: 2024-06-09 17:41:00 +0000
 image: assets/images/036/img_8e7a92550f.png
 description: ''
 meta_keywords: ''
 category: Dynamics 365 CE
+read_time: 10 mins
+published: true
+redirect_from:
+  - /retrieve-100k-records-from-dataverse-in-xrm-web-api-using-javascript.html
 categories:
   - Pagination
   - Model Driven Apps
@@ -15,8 +20,6 @@ categories:
   - JavaScript
   - Web resource
   - Dynamics 365 Web API
-redirect_from:
-  - /retrieve-100k-records-from-dataverse-in-xrm-web-api-using-javascript.html
 ---
 
 Struggling to fetch large data sets via the XRM Web API? No sweat! I've authored an article demonstrating how to efficiently fetch large datasets from the Dataverse XRM Web API using JavaScript. In the article, I cover both querying techniques, including FetchXML and OData Query, providing comprehensive guidance on handling substantial amounts of data.
