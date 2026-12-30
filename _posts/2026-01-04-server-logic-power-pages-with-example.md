@@ -11,7 +11,7 @@ category: Power Pages
 read_time: ''
 published: true
 redirect_from:
-  - /server-logic-in-power-pages-explained- with-real-time-api-example.html
+  - /server-logic-in-power-pages-explained-with-real-time-api-example.html
 categories:
   - Power Pages
   - HTML
