@@ -11,7 +11,7 @@ category: Dynamics 365 CE
 read_time: 10 mins
 published: true
 redirect_from:
-  - /how-to-unit-test-dynamics-365-crm- javascript-using-qunit.html
+  - /how-to-unit-test-dynamics-365-crm-javascript-using-qunit.html
 categories:
   - Unit Testing
   - JavaScript
