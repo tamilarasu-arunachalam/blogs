@@ -11,7 +11,7 @@ category: Dynamics 365 CE
 read_time: ''
 published: true
 redirect_from:
-  - /send-in-app-notifications-to-model-driven- app-from-power-automate.html
+  - /send-in-app-notifications-to-model-driven-app-from-power-automate.html
 categories:
   - Model Driven Apps
   - Dynamics 365 CRM Online
