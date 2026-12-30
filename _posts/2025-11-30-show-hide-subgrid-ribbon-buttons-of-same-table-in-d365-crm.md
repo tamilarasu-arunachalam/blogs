@@ -11,7 +11,7 @@ category: Dynamics 365 CE
 read_time: 10 mins
 published: true
 redirect_from:
-  - /show-hide-ribbon-buttons-for-subgrids-of- the-same-table-in-model-driven-apps.html
+  - /show-hide-ribbon-buttons-for-subgrids-of-the-same-table-in-model-driven-apps.html
 categories:
   - Dynamics 365 CE
   - Dynamics 365 CRM Online
