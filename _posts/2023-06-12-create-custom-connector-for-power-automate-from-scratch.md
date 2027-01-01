@@ -1,12 +1,16 @@
 ---
 layout: post
 post_id: '022'
-title: How to create Custom Connector for Power Automate from Scratch
+title: How to Create a Custom Connector for Power Automate
+seo_title: Create a Power Automate Custom Connector from Scratch
 date: 2023-06-12 17:41:00 +0000
 image: assets/images/022/img_374c6419b0.png
-description: ''
+description: Create a Power Automate custom connector from scratch using the free JSONPlaceholder API. Add an action, test it and use it in a cloud flow. Follow each step.
 meta_keywords: ''
 category: Power Automate
+read_time: 15 mins
+published: true
+redirect_from: []
 categories:
   - Power Apps
   - Custom Connector
@@ -113,6 +117,12 @@ In this article, I have used the [JSON Placeholder API](https://jsonplaceholder.
 
 ## Summary
 
-    Custom connectors are used for leveraging the API with the Power Apps or Power Automate. We can use this custom Connector with Power Apps too. By this way, we can create and use the custom connector in Power Automate.
+Custom connectors are used for leveraging the API with the Power Apps or Power Automate. We can use this custom Connector with Power Apps too. By this way, we can create and use the custom connector in Power Automate.
+
+## More Ways to Build Flows
+
+Once you're comfortable creating custom connectors, there are plenty of other Power Automate features worth exploring. You might start with [automating survey forms using Power Automate](https://tamilarasu.blog/host-html-survey-form-power-automate.html) or look at [AI Builder approval flows](https://tamilarasu.blog/ai-builder-prediction-model-approval-flow-power-automate.html) to see how automation can support different business scenarios.
+
+It's also worth understanding [secure inputs and outputs in Power Automate](https://tamilarasu.blog/power-automate-secure-inputs-outputs.html), especially when your flows handle sensitive data. These concepts can help you build more practical and secure automation solutions.
 
 Have a Great Day!
