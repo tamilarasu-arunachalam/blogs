@@ -21,7 +21,9 @@ categories:
 - [Custom Connectors](#custom-connectors)
 - [Creating Custom Connector](#creating-custom-connector)
 - [Use Custom Connector in Flow](#use-custom-connector-in-flow)
+- [More Ways to Build Flows](#more-ways-to-build-flows)
 - [Summary](#summary)
+- [References](#references)
 
 ## Connectors
 
