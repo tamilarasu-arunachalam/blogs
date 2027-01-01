@@ -2,10 +2,10 @@
 layout: post
 post_id: '022'
 title: How to Create a Custom Connector for Power Automate
-seo_title: Create a Power Automate Custom Connector from Scratch
+seo_title: Create a Custom Connector in Power Automate
 date: 2023-06-12 17:41:00 +0000
 image: assets/images/022/img_374c6419b0.png
-description: Create a Power Automate custom connector from scratch using the free JSONPlaceholder API. Add an action, test it and use it in a cloud flow. Follow each step.
+description: Learn how to create a custom connector in Power Automate from scratch, integrate external APIs, and build secure, reusable automation workflows.
 meta_keywords: ''
 category: Power Automate
 read_time: 15 mins
