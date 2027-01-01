@@ -27,19 +27,19 @@ categories:
 
     A connector is a proxy or wrapper around an API which enables interaction between the underlying service and Microsoft Power Automate or Power Apps. It gives users a means to link their accounts and use a library of premade actions and triggers to create apps and processes.
 
-    Each connector provides a set of actions and triggers that can be used. These activities can be readily utilised within your apps and processes after you connect to the underlying service.
+    Each connector provides a set of actions and triggers that can be used. These activities can be readily utilized within your apps and processes after you connect to the underlying service.
 
 ## Custom Connectors
 
     There may be occasions when you need to use APIs, services, and systems that don't have ready-made connectors. You can create bespoke connectors with their own triggers and actions to support more specialised circumstances. These connectors work by calling particular functions in the underlying service, and data is returned as a result.
 
-    You can use the custom connector in both Power Apps, Power Automate and Logic Apps. The custom connector can be shared to another user within the organization. Sharing is optional. They can use it as like the Microsoft managed connector.
+    You can use the custom connector in both Power Apps; Power Automate and Logic Apps. The custom connector can be shared to another user within the organization. Sharing is optional. They can use it as like the Microsoft managed connector.
 
 In this article, I have used the [JSON Placeholder API](https://jsonplaceholder.typicode.com/) for demonstrating the custom connector.
 
 ## Creating Custom Connector
 
--   Go to [https://make.powerautomate.com](https://make.powerautomate.com)  **→** Data  **→** Custom Connector.
+-   Go to [https://make.powerautomate.com](https://make.powerautomate.com)  **→** Data → Custom Connector.
 
 [![How to create Custom Connector for Power Automate from Scratch]({{ site.baseurl }}/assets/images/022/img_aef1785fda.png)]({{ site.baseurl }}/assets/images/022/img_aef1785fda.png)
 
@@ -124,5 +124,9 @@ Custom connectors are used for leveraging the API with the Power Apps or Power A
 Once you're comfortable creating custom connectors, there are plenty of other Power Automate features worth exploring. You might start with [automating survey forms using Power Automate](https://tamilarasu.blog/host-html-survey-form-power-automate.html) or look at [AI Builder approval flows](https://tamilarasu.blog/ai-builder-prediction-model-approval-flow-power-automate.html) to see how automation can support different business scenarios.
 
 It's also worth understanding [secure inputs and outputs in Power Automate](https://tamilarasu.blog/power-automate-secure-inputs-outputs.html), especially when your flows handle sensitive data. These concepts can help you build more practical and secure automation solutions.
+
+## References:
+
+- [Create a custom connector from scratch](https://learn.microsoft.com/en-us/connectors/custom-connectors/define-blank)
 
 Have a Great Day!
