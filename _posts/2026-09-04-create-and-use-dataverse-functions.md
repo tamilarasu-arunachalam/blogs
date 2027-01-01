@@ -2,7 +2,7 @@
 layout: post
 post_id: '083'
 title: Is Functions the Future of Low-Code Server-Side Logic in Power Platform?
-seo_title: Dataverse Functions for Low-Code Server Logic
+seo_title: 'Dataverse Functions: Low-Code Server Logic with Power Fx'
 date: 2026-09-06 23:11:00 +0530
 image: assets/images/083/dataverse-functions.png
 description: Explore Dataverse Functions, a low-code way to build server-side logic using Power Fx and integrate seamlessly with Power Apps and Power Automate.
@@ -10,13 +10,14 @@ meta_keywords: Dataverse Functions, Dataverse Plugins, Low Code Plugins, Server 
 category: Power Platform
 read_time: 10 mins
 published: true
+redirect_from: []
 ---
 
 As the traditional plugin process for executing server-side business logic is quite complex and time-consuming, developers need to create a Plugin as a custom class, compile it into a .NET Framework assembly, and then register the assembly using the Plugin Registration Tool in Dataverse.
 
 Although plugins provide powerful customization capabilities, the overall development and deployment process requires coding expertise and additional effort. We also have Dataverse Actions, where custom business logic can be implemented and invoked using Client Scripts, Power Automate Flows, or Plugins. However, this approach still involves development effort and technical knowledge.
 
-Until recently, plugins were the primary supported approach for implementing server-side business logic. This is where **Dataverse Functions** come into the picture, offering a simpler approach with minimal code and easier execution.
+Until recently, plugins were the primary supported approach for implementing server-side business logic. This is where **Dataverse Functions (Preview)** come into the picture, offering a simpler approach with minimal code and easier execution.
 
 Functions in Dataverse are executable commands and reusable solution objects in which business logic can be written using **Power Fx**. Power Fx is a general-purpose, strongly typed, declarative, and functional programming language.
 
@@ -42,7 +43,7 @@ As Functions are manually invokable and custom coded, they support parameters wi
 - String
 - Integer
 - Float
-- DateTime
+- Date Time
 - Decimal
 - Boolean
 
@@ -71,7 +72,7 @@ Follow the steps below:
 ![Create Dataverse Functions](assets/images/083/function-create-new-2.png)
 - Add the required **Input** and **Output Parameters** along with their names and data types.
 ![Create Dataverse Functions](assets/images/083/function-create-new-3.png)
-- Optionally, select table references from the supported list of Dataverse tables. These references can be used to access data through functions such as **Filter()** and **LookUp()**.
+- Optionally, select table references from the supported list of Dataverse tables. These references can be used to access data through functions such as **`Filter()`** and **`LookUp()`**.
 - Enter the Power Fx expression in the **Formula** field.
 - Save and publish the Function.
 - For example, I have created a function to get the revenue and credit limit by passing the account id as parameter.
@@ -92,11 +93,9 @@ To debug a Function using the `Trace()` function, ensure that plug-in and custom
 You can call your function with parameter like below
 
 ```plain
-Environment.new_GetRevenueandCreditLimit(
-{
+Environment.new_GetRevenueandCreditLimit({
     AccountId: a1837caf-84a4-4627-a0c6-8b8dc2fc7dc8
-}
-);
+});
 ```
 
 ### Power Automate Cloud Flow
@@ -125,9 +124,15 @@ Content-Type: application/json; charset=utf-8
 
 Dataverse Functions currently support only the list of Power Fx functions documented in Microsoft Learn. Before implementing Functions in production scenarios, it is recommended to review the latest supported functions and limitations in the official Microsoft documentation.
 
+## What's Next?
+
+As Power Fx continues to expand what's possible with low-code development in Power Platform, it's worth exploring how these capabilities apply to everyday Dataverse scenarios. How to [Clone Dataverse Records with Power Fx](https://tamilarasu.blog/clone-dataverse-records-power-fx-mda.html) in Model-Driven Apps covers a practical approach to duplicating records using Power Fx.
+
+Another useful topic is How to [restore the deleted Dataverse records in Dynamics 365 CRM](https://tamilarasu.blog/restore-deleted-records-dynamics-365-dataverse.html), especially when dealing with accidental deletions. Both scenarios highlight different aspects of working with Dataverse data while building and maintaining Power Platform solutions.
+
 ### References:
 
-- [Functions in Microsoft Dataverse - Power Apps - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/low-code-plug-ins?tabs=instant)
+- [Functions in Microsoft Dataverse - Power Apps - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-overview)
 - [Create and use functions in Microsoft Dataverse - Power Apps - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-create)
 - [Invoke a function using Power Platform - Power Apps - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-invoke)
 - [Example functions in Microsoft Dataverse - Power Apps - Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-examples)
