@@ -1,12 +1,16 @@
 ---
 layout: post
 post_id: '027'
-title: Dependent option sets using JavaScript in Model Driven Apps
+title: How to Create Dependent Option Sets in Model-Driven Apps
+seo_title: Dependent Option Sets Using JavaScript in Model-Driven Apps
 date: 2023-07-25 16:58:00 +0000
 image: assets/images/027/img_daf545a6e1.png
-description: ''
+description: Learn how to create dependent option sets using JavaScript in Model-Driven Apps and explore more Dynamics 365 CRM customization techniques.
 meta_keywords: ''
 category: Dynamics 365 CE
+read_time: 10 mins
+published: true
+redirect_from: []
 categories:
   - Model Driven Apps
   - Power Apps
@@ -72,5 +76,11 @@ For that, I have to set the on-change event on the qualification field and add t
 Save and Publish the form. Navigate to the form to check the script. The GIF is attached below.
 
 ![]({{ site.baseurl }}/assets/images/027/img_a997ffa5b2.gif)
+
+## More Ways to Customize Model-Driven Apps
+
+Dependent option sets are one way to make Model-Driven Apps more user-friendly, but there's plenty more you can customize. For example, you can [hide ribbon buttons based on the Dynamics 365 environment](https://tamilarasu.blog/hide-ribbon-button-based-on-environment-type-d365-ce-js.html) using JavaScript or [build a user app access checker in Dynamics 365 CRM](https://tamilarasu.blog/dynamics-365-user-app-access-checker.html) to explore app access.
+
+Beyond functionality, small interface changes can also improve the user experience. If you're interested in personalizing the look and feel, [switching to dark mode in Dynamics 365 CRM](https://tamilarasu.blog/dark-mode-model-driven-apps-dynamics-365.html) and Model-Driven Apps is another useful topic to explore.
 
 Have a good day!
