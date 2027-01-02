@@ -12,6 +12,9 @@
   <link rel="manifest" href="{{ '/assets/favicon/site.webmanifest' | relative_url }}">
   {% seo title=false %}
   <title>{{ page.seo_title | default: page.title }}</title>
+  {% if page.noindex %}
+  <meta name="robots" content="noindex, nofollow">
+  {% endif %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}"
     href="{{ site.url }}{{ site.baseurl }}/feed.xml">
   <!-- keywords -->
@@ -71,7 +74,7 @@
     {% if page.body_class contains 'legal-page' %}
     <header class="py-5 bg-light mb-5">
       <div class="container text-center py-5">
-        <h1 class="display-3 fw-bold mb-4 serif">{{ page.title }}</h1>
+        <h1 class="display-3 fw-bold mb-4 serif">{{ page.h1 | default: page.title }}</h1>
       </div>
     </header>
     <section class="container mb-5 pb-5">
@@ -187,11 +190,97 @@
   <script>
     window.addEventListener('load', function () {
       const coffeeModal = document.getElementById('coffee-thanks-modal');
-      if (!coffeeModal || !window.bootstrap) return;
+      if (!coffeeModal || !window.bootstrap || !window.indexedDB) return;
+
+      const databaseName = 'blogs-prompt-state';
+      const storeName = 'prompt-state';
+      const recordKey = 'coffee-thanks';
+
+      function getLocalDateKey() {
+        const now = new Date();
+        const year = now.getFullYear();
+        const month = String(now.getMonth() + 1).padStart(2, '0');
+        const day = String(now.getDate()).padStart(2, '0');
+        return `${year}-${month}-${day}`;
+      }
+
+      function openDatabase() {
+        return new Promise(function (resolve, reject) {
+          const request = window.indexedDB.open(databaseName, 1);
+
+          request.onupgradeneeded = function () {
+            const database = request.result;
+            if (!database.objectStoreNames.contains(storeName)) {
+              database.createObjectStore(storeName);
+            }
+          };
+
+          request.onsuccess = function () {
+            resolve(request.result);
+          };
+
+          request.onerror = function () {
+            reject(request.error);
+          };
+        });
+      }
+
+      function readPromptState(database) {
+        return new Promise(function (resolve, reject) {
+          const transaction = database.transaction(storeName, 'readonly');
+          const request = transaction.objectStore(storeName).get(recordKey);
+
+          request.onsuccess = function () {
+            resolve(request.result);
+          };
+
+          request.onerror = function () {
+            reject(request.error);
+          };
+        });
+      }
+
+      function savePromptState(database) {
+        return new Promise(function (resolve, reject) {
+          const transaction = database.transaction(storeName, 'readwrite');
+          transaction.objectStore(storeName).put({
+            flag: true,
+            date: getLocalDateKey(),
+            shownAt: new Date().toISOString()
+          }, recordKey);
+
+          transaction.oncomplete = function () {
+            resolve();
+          };
+
+          transaction.onerror = function () {
+            reject(transaction.error);
+          };
+        });
+      }
 
       window.setTimeout(function () {
-        window.bootstrap.Modal.getOrCreateInstance(coffeeModal).show();
-      }, 30000);
+        openDatabase()
+          .then(function (database) {
+            return readPromptState(database).then(function (state) {
+              return { database: database, state: state };
+            });
+          })
+          .then(function (result) {
+            if (result.state && result.state.flag && result.state.date === getLocalDateKey()) {
+              result.database.close();
+              return;
+            }
+
+            return savePromptState(result.database).then(function () {
+              result.database.close();
+              window.bootstrap.Modal.getOrCreateInstance(coffeeModal).show();
+            });
+          })
+          .catch(function () {
+            // The modal remains hidden if its persistence state cannot be read or saved.
+          });
+      }, 45000);
     }, { once: true });
   </script>
 </body>

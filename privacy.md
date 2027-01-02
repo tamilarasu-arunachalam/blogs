@@ -1,8 +1,11 @@
 ---
 layout: default
 title: Privacy Policy
+h1: Privacy Policy
 permalink: /privacy
 body_class: legal-page
+description: Read the privacy policy for Tamilarasu's Blog, including cookie preferences, analytics, advertising, and data handling.
+noindex: false
 redirect_from:
   - /privacy/
 ---

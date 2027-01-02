@@ -1,8 +1,11 @@
 ---
 layout: default
 title: Terms and Conditions
+h1: Terms and Conditions
 permalink: /terms
 body_class: legal-page
+description: Read the terms and conditions governing access to and use of Tamilarasu's Blog.
+noindex: false
 redirect_from:
   - /terms/
 ---

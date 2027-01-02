@@ -1,12 +1,53 @@
 ---
 layout: default
 title: Tools I Built
+h1: Custom Developer Utilities
 permalink: /tools
+description: Discover free developer utilities built by Tamilarasu Arunachalam for productivity, Dynamics 365 CRM, Power Platform, and everyday web workflows.
+noindex: false
+redirect_from:
+  - /tools/
+tools:
+  - name: Tube Flash Kit
+    image: /assets/images/tube-flash-kit-icon.png
+    description: A comprehensive YouTube productivity extension featuring a playlist progress tracker, Focus Mode, and a distraction-free interface for learners.
+    tag: Featured Tool
+    url: /tube-flask-kit
+  - name: XRM FlashCode
+    image: /assets/images/xrm-flash-code-icon.png
+    description: A VS Code-style editor for Dynamics 365 CRM. Edit, format, and publish JavaScript, HTML, CSS, and XML web resources.
+    tag: Chrome Extension
+    url: /xrm-flash-code
+  - name: XRM FlashQuery
+    image: /assets/images/xrm-fq-icon128.png
+    description: A high-performance FetchXML and SQL query builder for Dynamics 365, Microsoft Dataverse, and Power Platform.
+    tag: Chrome Extension
+    url: /xrm-flash-query
+  - name: HTML to Markdown
+    image: ""
+    description: Migrate a blog or clean up content by converting raw HTML into clean Markdown while preserving Liquid variables and Gist scripts.
+    tag: Web Tool
+    url: /html-to-markdown
+  - name: Text to File Generator
+    image: ""
+    description: Quickly convert raw text or rich text inputs into downloadable files of any extension, including TXT, MD, HTML, JSON, and CSV.
+    tag: Web Tool
+    url: /text-to-file
+  - name: WhatsApp Link Generator
+    image: ""
+    description: Generate direct wa.me click-to-chat links with custom pre-filled messages for phone numbers without saving them to contacts.
+    tag: Web Tool
+    url: /whatsapp-link-generator
+  - name: Permalink Generator
+    image: ""
+    description: Create clean, SEO-friendly URL slugs from post titles and other content.
+    tag: Web Tool
+    url: /permalink-generator
 ---
 
 <header class="py-5 bg-light mb-5">
     <div class="container text-center py-5">
-        <h1 class="display-3 fw-bold mb-4 serif">Custom Developer Utilities</h1>
+        <h1 class="display-3 fw-bold mb-4 serif">{{ page.h1 }}</h1>
         <p class="lead text-muted max-w-2xl mx-auto">I build these tools to solve my own productivity bottlenecks. They
             are open-source and free for all developers.</p>
     </div>
@@ -14,127 +55,30 @@ permalink: /tools
 
 <section class="container mb-5 pb-5">
     <div class="row g-4">
-        <!-- Tool Card 1: Tube Flash Kit -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white">
-                <div class="mb-3">
-                    <img src="{{ '/assets/images/tube-flash-kit-icon.png' | relative_url }}" alt="Tube Flash Kit"
-                        width="60" class="mb-3 rounded-3 shadow-sm">
-                </div>
-                <h2 class="h4 fw-bold mb-3">Tube Flash Kit</h2>
-                <p class="text-muted small mb-4">A comprehensive YouTube productivity extension featuring a playlist
-                    progress tracker, Focus Mode, and a distraction-free interface for learners.</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-primary bg-opacity-10 text-primary border-primary border-opacity-25">Featured
-                        Tool</span>
-                    <a href="{{ '/tube-flask-kit' | relative_url }}"
-                        class="btn btn-outline-dark btn-sm rounded-pill px-3">Learn More</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 2: XRM FlashCode -->
+        {% for tool in page.tools %}
         <div class="col-md-6 col-lg-4">
             <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
                 <div class="mb-3">
-                    <img src="{{ '/assets/images/xrm-flash-code-icon.png' | relative_url }}" alt="XRM FlashCode"
-                        width="60" height="60" class="mb-3 rounded-3 shadow-sm">
-                </div>
-                <h2 class="h4 fw-bold mb-3">XRM FlashCode</h2>
-                <p class="text-muted small mb-4">A VS Code-style editor for Dynamics 365 CRM. Edit, format, and publish JavaScript, HTML, CSS, and XML web resources.</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-primary bg-opacity-10 text-primary border-primary border-opacity-25">Chrome Extension</span>
-                    <a href="{{ '/xrm-flash-code' | relative_url }}"
-                        class="btn btn-outline-dark btn-sm rounded-pill px-3">Learn More</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 3: XRM FlashQuery -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
-                <div class="mb-3">
-                    <img src="{{ '/assets/images/xrm-fq-icon128.png' | relative_url }}" alt="XRM FlashQuery"
-                        width="60" height="60" class="mb-3 rounded-3 shadow-sm">
-                </div>
-                <h2 class="h4 fw-bold mb-3">XRM FlashQuery</h2>
-                <p class="text-muted small mb-4">A high-performance FetchXML and SQL query builder for Dynamics 365, Microsoft Dataverse, and Power Platform.</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-primary bg-opacity-10 text-primary border-primary border-opacity-25">Chrome Extension</span>
-                    <a href="{{ '/xrm-flash-query' | relative_url }}"
-                        class="btn btn-outline-dark btn-sm rounded-pill px-3">Learn More</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 4: HTML to Markdown Converter -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
-                <div class="mb-3">
-                    <div class="bg-warning bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center text-warning p-3" style="width: 60px; height: 60px;">
-                        <i class="bi bi-markdown-fill h3 mb-0"></i>
-                    </div>
-                </div>
-                <h2 class="h4 fw-bold mb-3">HTML to Markdown</h2>
-                <p class="text-muted small mb-4">Migrating a blog or cleanup? Paste raw HTML or drag files to get clean Markdown, preserving liquid variables and Gist scripts.</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-success bg-opacity-10 text-success border-success border-opacity-25">Web Tool</span>
-                    <a href="{{ '/html-to-markdown' | relative_url }}" class="btn btn-outline-dark btn-sm rounded-pill px-3">Launch Tool</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 5: Text to File Generator -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
-                <div class="mb-3">
-                    <div class="bg-info bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center text-info p-3" style="width: 60px; height: 60px;">
-                        <i class="bi bi-file-earmark-arrow-down-fill h3 mb-0"></i>
-                    </div>
-                </div>
-                <h2 class="h4 fw-bold mb-3">Text to File Generator</h2>
-                <p class="text-muted small mb-4">Quickly convert raw text or rich text inputs into downloadable files of any extension (.txt, .md, .html, .json, .csv, and more).</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-success bg-opacity-10 text-success border-success border-opacity-25">Web Tool</span>
-                    <a href="{{ '/text-to-file' | relative_url }}" class="btn btn-outline-dark btn-sm rounded-pill px-3">Launch Tool</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 6: WhatsApp Link Generator -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
-                <div class="mb-3">
-                    <div class="bg-success bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center text-success p-3" style="width: 60px; height: 60px;">
-                        <i class="bi bi-whatsapp h3 mb-0"></i>
-                    </div>
-                </div>
-                <h2 class="h4 fw-bold mb-3">WhatsApp Link Generator</h2>
-                <p class="text-muted small mb-4">Generate direct wa.me click-to-chat links with custom pre-filled messages for numbers without saving them to contacts.</p>
-                <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-success bg-opacity-10 text-success border-success border-opacity-25">Web Tool</span>
-                    <a href="{{ '/whatsapp-link-generator' | relative_url }}" class="btn btn-outline-dark btn-sm rounded-pill px-3">Launch Tool</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Tool Card 7: Permalink Generator -->
-        <div class="col-md-6 col-lg-4">
-            <div class="tool-card p-4 h-100 shadow-sm border-0 bg-white d-flex flex-column">
-                <div class="mb-3">
-                    <div class="bg-secondary bg-opacity-10 rounded-3 d-flex align-items-center justify-content-center text-secondary p-3"
+                    {% if tool.image %}
+                    <img src="{{ tool.image | relative_url }}" alt="{{ tool.name }}" width="60" height="60"
+                        class="mb-3 rounded-3 shadow-sm">
+                    {% else %}
+                    <div class="bg-light rounded-3 d-flex align-items-center justify-content-center text-primary p-3"
                         style="width: 60px; height: 60px;">
-                        <i class="bi bi-link-45deg h3 mb-0"></i>
+                        <i class="bi bi-tools h3 mb-0"></i>
                     </div>
+                    {% endif %}
                 </div>
-                <h2 class="h4 fw-bold mb-3">Permalink Generator</h2>
-                <p class="text-muted small mb-4">Create clean, SEO-friendly URL slugs from post titles and other content.</p>
+                <h2 class="h4 fw-bold mb-3">{{ tool.name }}</h2>
+                <p class="text-muted small mb-4">{{ tool.description }}</p>
                 <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
-                    <span class="badge bg-success bg-opacity-10 text-success border-success border-opacity-25">Web Tool</span>
-                    <a href="{{ '/permalink-generator' | relative_url }}" class="btn btn-outline-dark btn-sm rounded-pill px-3">Launch Tool</a>
+                    <span class="badge bg-primary bg-opacity-10 text-primary border-primary border-opacity-25">{{ tool.tag }}</span>
+                    <a href="{{ tool.url | relative_url }}"
+                        class="btn btn-outline-dark btn-sm rounded-pill px-3">Launch Tool</a>
                 </div>
             </div>
         </div>
+        {% endfor %}
     </div>
 </section>
 
